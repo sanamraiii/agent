@@ -1,0 +1,10 @@
+# Keep secret API keys out of Git
+.env
+
+# Python virtual environments
+.venv/
+venv/
+
+# Python temporary cache files
+__pycache__/
+*.py[cod]
